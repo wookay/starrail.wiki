@@ -1,4 +1,4 @@
-[[party]]
+[[party]], party ‐ guide
 
 | tier | damage dealer | debuffer   | amplifier | sustain                           |
 |------|---------------|------------|-----------|-----------------------------------|
