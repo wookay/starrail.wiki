@@ -28,3 +28,4 @@
 
 * 참고
   - 붕괴 스타레일 세팅 정리  https://docs.google.com/spreadsheets/d/1wy0x-FTlY4kDF9ob6vK-P57Yc54ajr8Oc5JFcXoS2Zc/
+  - 崩壊スターレイルダメージ計算シミュレータ  https://honkai.asagi-game.com/
