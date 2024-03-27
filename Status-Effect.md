@@ -16,10 +16,10 @@ https://honkai-star-rail.fandom.com/wiki/Status_Effect#Debuffs
    - Good Night, Belobog  [비술] 굿나잇, 벨로보그 - ⚡감전 상태 (3턴)
    - Lightning Flash  [전투 스킬] 전광석화의 순간 (확산) - ⚡감전 상태 (80%, 2턴)
 
-** 광추
-  - Trend of the Universal Market  우주 시장 동향 - 🔥연소 상태
-    - 미츠키
-    - 불척자
+** Light Cone  광추
+  - Trend of the Universal Market  우주 시장 동향 - 보존, 방어력 증가 - 🔥연소 상태
+    - March 7th  미츠키
+    - Trailblazer (Fire)  불척자
 
 ### Removing Debuffs  디버프 제거하기
  * Huohuo  곽향
