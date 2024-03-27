@@ -23,7 +23,11 @@ https://honkai-star-rail.fandom.com/wiki/Status_Effect#Debuffs
 
 ### Removing Debuffs  디버프 제거하기
  * Huohuo  곽향
-    - Possession: Ethereal Metaflow  [특성] 빙의•천기합일 (회복) - 전투 스킬 - 양명(禳命) 획득
-    - Talisman: Protection  [전투 스킬] 부적•보명호신 (회복)
+    - Possession: Ethereal Metaflow  [특성] 빙의•천기합일 (회복) - 전투 스킬 - 양명(禳命) 획득 - 디버프 해제
+    - Talisman: Protection  [전투 스킬] 부적•보명호신 (회복) - 디버프 해제
  * Lynx  링스
-    - Snowfield First Aid  [필살기] 설원 구급 방침 (회복)
+    - Snowfield First Aid  [필살기] 설원 구급 방침 (회복) - 디버프 해제
+ * March 7th  미츠키
+    - Purify  [추가 능력] 순결 - 전투 스킬 - 디버프 해제
+ * Natasha  나타샤
+    - Soothe  [추가 능력] 완화 - 전투 스킬 - 디버프 해제
