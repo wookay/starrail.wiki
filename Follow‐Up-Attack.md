@@ -1,6 +1,6 @@
 https://honkai-star-rail.fandom.com/wiki/Follow-Up_Attack
 
-### Follow-Up Attack
+### Follow-Up Attack  추가 공격
 * Dr. Ratio
   - Cogito, Ergo Sum  [특성] 나는 생각한다, 고로 존재한다 (단일 공격)
 
