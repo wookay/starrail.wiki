@@ -1,23 +1,23 @@
 https://honkai-star-rail.fandom.com/wiki/Status_Effect#Debuffs
 
-** Debuffs  디버프 걸기
+### Debuffs  디버프 걸기
  - Guinaifen  계네빈
-   - Blazing Welcome  [전투 스킬] 좋은 출발 (확산) - 연소 상태
+   - Blazing Welcome  [전투 스킬] 좋은 출발 (확산) - 🔥연소 상태
  - Black Swan  블랙 스완
-   - Bliss of Otherworld's Embrace  [필살기] 저편의 품에 취해 (범위 공격) - 발로 (풍화, 열상, 연소, 감전) 상태
+   - Bliss of Otherworld's Embrace  [필살기] 저편의 품에 취해 (범위 공격) - 발로 (🌪️풍화, 🗡열상(출혈), 🔥연소, ⚡감전) 상태
    - Decadence, False Twilight  [전투 스킬] 실추, 거짓된 신의 황혼 (확산) - 아르카나 1스택
    - From Façade to Vérité  [비술] 진상을 파악하고 표징을 버려라 (강화) - 아르카나 1스택
    - Loom of Fate's Caprice  [특성] 변덕스러운 운명의 베틀 (방해) - 아르카나 1스택
    - Percipience, Silent Dawn  [일반 공격] 통찰, 침묵의 새벽 (단일 공격) - 아르카나 1스택 (65%)
  - March 7th  미츠키
-   - Freezing Beauty  [비술] 빙결의 순간 - 빙결 상태
-   - Glacial Cascade  [필살기] 얼음 화살비의 시간 (범위 공격) - 빙결 상태 (50%)
+   - Freezing Beauty  [비술] 빙결의 순간 - ❄️빙결 상태
+   - Glacial Cascade  [필살기] 얼음 화살비의 시간 (범위 공격) - ❄️빙결 상태 (50%)
  - Serval  서벌
-   - Good Night, Belobog  [비술] 굿나잇, 벨로보그 - 감전 상태 (3턴)
-   - Lightning Flash  [전투 스킬] 전광석화의 순간 (확산) - 감전 상태 (80%, 2턴)
+   - Good Night, Belobog  [비술] 굿나잇, 벨로보그 - ⚡감전 상태 (3턴)
+   - Lightning Flash  [전투 스킬] 전광석화의 순간 (확산) - ⚡감전 상태 (80%, 2턴)
 
 ** 광추
-  - 우주 시장 동향 - 연소 상태
+  - Trend of the Universal Market  우주 시장 동향 - 🔥연소 상태
     - 미츠키
     - 불척자
 
