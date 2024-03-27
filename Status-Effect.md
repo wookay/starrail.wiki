@@ -1,6 +1,23 @@
 https://honkai-star-rail.fandom.com/wiki/Status_Effect#Debuffs
 
-### Debuffs  디버프 걸기
+### Debuffs  디버프 효과 종류
+* 🗡Bleed
+  - Takes Physical DoT at the beginning of turn(s).
+* 🔥Burn 
+  - Takes Fire DoT at the beginning of turn(s).
+* ❄️Frozen 
+  - Unable to take action while Frozen; Upon unfreezing, takes Ice DMG, skips the current turn but advances the next turn forward by 50%.
+* ⚡Shock 
+  - Takes Lightning DoT at the beginning of turn(s).
+* 🌪️Wind Shear
+  - Takes Wind DoT at the beginning of turn(s).
+* 🌠Entanglement 
+  - Delays action; Unable to take action while Entangled; Takes Quantum DMG at the beginning of turn(s).
+* 🌾Imprisonment 
+  - Delays action; Decreases SPD; Unable to take action while Imprisoned.
+
+
+### apply elemental debuffs to enemies  적에게 디버프 걸기
  - Guinaifen  계네빈
    - Blazing Welcome  [전투 스킬] 좋은 출발 (확산) - 🔥연소 상태
  - Black Swan  블랙 스완
@@ -21,7 +38,7 @@ https://honkai-star-rail.fandom.com/wiki/Status_Effect#Debuffs
     - March 7th  미츠키
     - Trailblazer (Fire)  불척자
 
-### Removing Debuffs  디버프 제거하기
+### Removing Debuffs  나에게 걸린 디버프 해제하기
  * Huohuo  곽향
     - Possession: Ethereal Metaflow  [특성] 빙의•천기합일 (회복) - 전투 스킬 - 양명(禳命) 획득 - 디버프 해제
     - Talisman: Protection  [전투 스킬] 부적•보명호신 (회복) - 디버프 해제
