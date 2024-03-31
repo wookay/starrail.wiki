@@ -18,8 +18,8 @@ party, [[party ‐ guide]], [[캐릭 육성]]
 | ✅C  | SUSTAIN       | ❄️미츠키(E6) | Mar. 7th    | 보존 | 우주 시장 동향 (I)       | 벨로보그 - 방, 방         | 철위대4 - HP%, 방     | 방 공 효명 속도 격특  |
 |      |               |             |              |     |                        |                         |                     |                    |
 |   S  | DAMAGE DEALER | 🌠청작(E2) | Qingque       | 지식 | 오늘도 평화로운 하루(I)    | 뭇별 - 양자피해, 공        | 천재 - 치확, 속도    |                    |
-|   B  | SPECIALIST    | 🔥계네빈(E6) | Guinaifen    | 공허 | 밤 인사와 잠든 얼굴 (III) | 그라모스 - 화염피해, 공    | 메신저4 - 치피, 속도  | 공 속도 효명         |
 |   A  | SPECIALIST    | 🌠설의(E2)  | Xueyi        | 파멸 | 비밀 맹세 (I)            | 탈리아 - 양자피해, 공      | 천재 - 치확, HP%     | 공 치치             |
+|   B  | SPECIALIST    | 🔥계네빈(E6) | Guinaifen    | 공허 | 밤 인사와 잠든 얼굴 (III) | 그라모스 - 화염피해, 공    | 메신저4 - 치피, 속도  | 공 속도 효명         |
 |   B  | AMPLIFIER     | 🔥아스타(E3) | Asta         | 화합 | 과거와 미래 (V)          |                         |                     | 격특 속도 HP 방 효저  |
 |   B  | AMPLIFIER     | 🗡한아(E1)  | Hanya         | 화합 | 맞물린 톱니 (V)         |                         |                     | 속도 효저 HP         |
 |   C  | SUSTAIN       | 🗡나타샤(E4) | Natasha      | 풍요 | 수술 후의 대화(V)        | 바커공 - HP%, HP%        | 메신저 - 치유, 속도   | HP 효저 속도 방      |
