@@ -19,7 +19,7 @@ party, [[party ‐ guide]], [[캐릭 육성]]
 |   C  | SPECIALIST    | 🔥불척자     | Trailblazer  | 보존 | 우주 시장 동향 (I)       | 벨로보그 - 방, 방          | 메신저4 - 방, 방     |                    |
 |   B  | AMPLIFIER     | 🔥아스타(E3) | Asta         | 화합 | 과거와 미래 (V)          |                         |                     | 격특 속도 HP 방 효저  |
 |   B  | AMPLIFIER     | 🗡한아(E1)  | Hanya         | 화합 | 맞물린 톱니 (V)         |                         |                     | 속도 효저 HP         |
-|   C  | SUSTAIN       | ❄️미츠키(E6) | Mar. 7th     | 보존 | 우주 시장 동향 (I)       | 벨로보그 - 방, 방         |                     | 방 공 효명 속도 격특  |
+| ✅C | SUSTAIN       | ❄️미츠키(E6) | Mar. 7th     | 보존 | 우주 시장 동향 (I)       | 벨로보그 - 방, 방         | 철위대4 - HP%, 방     | 방 공 효명 속도 격특  |
 |   C  | SUSTAIN       | 🗡나타샤(E4) | Natasha      | 풍요 | 수술 후의 대화(V)        | 바커공 - HP%, HP%        | 메신저 - 치유, 속도   | HP 효저 속도 방      |
 |      |               |             |              |     |                        |                         |                     |                    |
 
