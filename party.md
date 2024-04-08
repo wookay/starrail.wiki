@@ -13,7 +13,7 @@ party, [[party ‐ guide]], [[캐릭 육성]]
 | ✅S+ | AMPLIFIER     | ❄️완매(E0)  | Ruan Mei    | 화합 | 기억 속 모습 (I)          | 탈리아 - HP%, 격특     | 괴도4 - HP%, 속도    | 격특 속도 효저 HP    |
 | ✅S  | AMPLIFIER     | 🌠은랑(E0)  | Silver Wolf | 공허 |                         | 불로인 - 양자피해, HP%     | 철위대4 - 효명, HP%  | 속도 효명 격특 방 HP  |
 | ✅A  | AMPLIFIER     | ❄️페라(E6)  | Pela        | 공허 | 초보자 임무 시작 전(V)     | 용골 - HP%, 에충         | 메신2혹한2 - 효명, HP% | 효명 속도 치치 공    |
-| ✅B  | AMPLIFIER     | 🔥아스타(E3) | Asta         | 화합 | 맞물린 톱니 (V)          | 페나코니 - HP%, 에충      | 철위대4 - HP%, 속도   | 속도 HP 방 효저     |
+| ✅B  | AMPLIFIER     | 🔥아스타(E4) | Asta        | 화합 | 맞물린 톱니 (V)          | 페나코니 - HP%, 에충      | 철위대4 - HP%, 속도   | 속도 HP 방 효저     |
 | ✅B  | AMPLIFIER     | 🗡한아(E6)  | Hanya       | 화합 | 누월재운의 뜻 (I)          | 용골 - 물리피해, 에충     | 메신저4 - HP%, 속도   | 속도 효저 HP        |
 | ✅C  | AMPLIFIER     | 🌾어공(E1)  | Yukong     | 화합 | 아직 전투는 끝나지 않았다 (II) | 불로인2 - HP%, HP%     | 메신2철위2 - 치확, 속도 | 속도 공치치 HP 효저 |
 |      |               |             |             |     |                         |                          |                    |                    |
