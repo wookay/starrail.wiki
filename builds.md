@@ -3,16 +3,16 @@ https://www.prydwen.gg/star-rail/characters/pela
 
 BEST STATS
 
-Body
+* Body:
 Effect HIT Rate, HP%
 
-Feet
+* Feet:
 Speed
 
-Planar Sphere
+* Planar Sphere:
 HP%, DEF%
 
-Link Rope
+* Link Rope:
 Energy Regen Rate
 
 Substats:
