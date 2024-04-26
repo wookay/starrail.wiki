@@ -47,7 +47,7 @@ party, [[party ‐ guide]], [[캐릭 육성]]
  - AoE - 서벌, 헤르타
  - Blast
  - Bounce
- - 추가 공격 - Follow-Up ATK (레이시오. 헤르타)
+ - 추가 공격 - Follow-Up ATK (레이시오, 헤르타, 클라라, 히메코, 토파즈, 경원)
  - 지속 딜 - Damage over Time (DoT) - (블랙스완, 계네빈)
  - 💢격특 - Break (설의, 완매)
  - https://www.prydwen.gg/star-rail/tier-list/
